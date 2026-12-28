@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+    
+    <!--Hyponeedle Microlauncher. Good accuracy in short range (maybe too much), lousy long range. Low damage but applies the hediff well. This is the basis of all other hyponeedle weapons.-->
+
+    <ThingDef ParentName="BaseHumanMakeableGun">
+        <defName>Gun_HyponeedleMicrolauncher</defName>
+        <label>hyponeedle microlauncher</label>
+        <description>A compact hand-held launcher designed to fire hollow hyponeedles.</description>
+
+        <techLevel>Industrial</techLevel>
+
+        <graphicData>
+            <texPath>HyponeedleMicrolauncher</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+
+        <uiIconScale>1.5</uiIconScale>
+
+        <soundInteract>Interact_Autopistol</soundInteract>
+
+        <recipeMaker>
+            <researchPrerequisites>
+                <li>BlowbackOperation</li>
+                <li>StandardGravtech</li>
+            </researchPrerequisites>
+            <skillRequirements>
+                <Crafting>8</Crafting>
+            </skillRequirements>
+            <displayPriority>60</displayPriority>
+        </recipeMaker>
+
+        <weaponTags>
+            <li>SimpleGun</li>
+        </weaponTags>
+
+        <weaponClasses>
+            <li>RangedLight</li>
+        </weaponClasses>
+
+        <statBases>
+            <WorkToMake>15000</WorkToMake>
+            <Mass>2</Mass>
+            <AccuracyTouch>0.96</AccuracyTouch>
+            <AccuracyShort>0.84</AccuracyShort>
+            <AccuracyMedium>0.48</AccuracyMedium>
+            <AccuracyLong>0.36</AccuracyLong>
+        </statBases>
+
+        <costList>
+            <Steel>25</Steel>
+            <ComponentSpacer>1</ComponentSpacer>
+        </costList>
+
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>Bullet_Hyponeedle</defaultProjectile>
+                <warmupTime>0.5</warmupTime>
+                <range>23</range>
+                <soundCast>Shot_ChargeRifle</soundCast>
+                <soundCastTail>GunTail_Medium</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+            </li>
+        </verbs>
+
+        <tools>
+            <li>
+                <label>grip</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+        </tools>
+
+    </ThingDef>
+</Defs>

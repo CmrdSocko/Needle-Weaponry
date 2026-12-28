@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Needle Weaponry</name>
+    <author>ComradeSocko</author>
+    <packageId>Socko.NeedleWeaponry</packageId>
+    <description>
+        A collection of improvised needle weapons designed to compromise vacuum-protective apparel.
+    </description>
+    <supportedVersions>
+        <li>1.7</li>
+    <modDependencies>
+        <li>
+            <packageId>Ludeon.Rimworld.Odyssey</packageId>
+            <displayName>Rimworld - Odyssey</displayName>
+        </li>
+    </modDependencies>
+</ModMetaData>
