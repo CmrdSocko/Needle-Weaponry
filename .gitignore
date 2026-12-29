@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+
+# Local RimWorld game assemblies
+Assemblies/
+
+# Visual Studio / VS Code local files
+.vs/
+*.user
+*.suo
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+    
+    <!--Hyponeedle Microlauncher. Good accuracy in short range (maybe too much), lousy long range. Low damage but applies the hediff well. This is the basis of all other hyponeedle weapons.-->
+
+    <ThingDef ParentName="BaseHumanMakeableGun">
+        <defName>Gun_HyponeedleMicrolauncher</defName>
+        <label>hyponeedle microlauncher</label>
+            <description>Often called the Porcupine in seedy orbital bars and pirate saloons, the Hyponeedle Microlauncher was first built in clandestine gunsmithies on rebelling imperial worlds. Compact and easy to conceal, it became a favorite among boarding crews, saboteurs, and cutthroats who wanted a leg up against technologically and logistically superior imperial forces and traders.
+
+The Microlauncher fires tiny, ultrastiff needles that bury themselves in soft tissue. They don't inflict the grievous injuries of conventional firearms, but leave their target exposed to the environment.</description>
+
+        <techLevel>Industrial</techLevel>
+
+        <graphicData>
+            <texPath>HyponeedleMicrolauncher</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>0.7</drawSize>
+        </graphicData>
+
+        <uiIconScale>1.5</uiIconScale>
+
+        <soundInteract>Interact_Autopistol</soundInteract>
+
+        <recipeMaker>
+            <researchPrerequisites>
+                <li>BlowbackOperation</li>
+                <li>StandardGravtech</li>
+            </researchPrerequisites>
+            <skillRequirements>
+                <Crafting>8</Crafting>
+            </skillRequirements>
+            <displayPriority>60</displayPriority>
+        </recipeMaker>
+
+        <weaponTags>
+            <li>SimpleGun</li>
+        </weaponTags>
+
+        <weaponClasses>
+            <li>RangedLight</li>
+        </weaponClasses>
+
+        <statBases>
+            <WorkToMake>9000</WorkToMake>
+            <Mass>2</Mass>
+            <AccuracyTouch>0.96</AccuracyTouch>
+            <AccuracyShort>0.84</AccuracyShort>
+            <AccuracyMedium>0.48</AccuracyMedium>
+            <AccuracyLong>0.36</AccuracyLong>
+        </statBases>
+
+        <costList>
+            <Steel>25</Steel>
+            <ComponentSpacer>1</ComponentSpacer>
+        </costList>
+
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>Bullet_Hyponeedle</defaultProjectile>
+                <warmupTime>0.5</warmupTime>
+                <range>23</range>
+                <soundCast>Shot_Minigun</soundCast>
+                <soundCastTail>GunTail_Medium</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+            </li>
+        </verbs>
+
+        <tools>
+            <li>
+                <label>grip</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+        </tools>
+
+    </ThingDef>
+
+    <!-- Hyponeedle Launcher, a rifle -->
+
+    <ThingDef ParentName="BaseHumanMakeableGun">
+        <defName>Gun_HyponeedleLauncher</defName>
+        <label>hyponeedle launcher</label>
+        <description>Known among pirate crews as the Tarantula, this cumbersome weapon is favored by clever gunners who prefer entrenching themselves in favorable terrain. Initially built by clandestine gunsmithies in rebelling imperial planets, it has spread to many pirate crews across the void.
+
+The launcher spits out volleys of stiff hyponeedles at a steady pace, overwhelming protective suits with punctures.</description>
+
+        <techLevel>Industrial</techLevel>
+
+        <graphicData>
+            <texPath>HyponeedleLauncher</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.2</drawSize>
+        </graphicData>
+
+        <uiIconScale>1.5</uiIconScale>
+
+
+        <soundInteract>Interact_Autopistol</soundInteract>
+
+        <recipeMaker>
+            <researchPrerequisites>
+                <li>GasOperation</li>
+                <li>StandardGravtech</li>
+            </researchPrerequisites>
+            <skillRequirements>
+                <Crafting>12</Crafting>
+            </skillRequirements>
+            <displayPriority>445</displayPriority>
+        </recipeMaker>
+
+        <weaponTags>
+            <li>SimpleGun</li>
+        </weaponTags>
+
+        <weaponClasses>
+            <li>RangedHeavy</li>
+        </weaponClasses>
+
+        <statBases>
+            <WorkToMake>15000</WorkToMake>
+            <Mass>9</Mass>
+                <AccuracyTouch>0.30</AccuracyTouch>
+                <AccuracyShort>0.55</AccuracyShort>
+                <AccuracyMedium>0.67</AccuracyMedium>
+                <AccuracyLong>0.45</AccuracyLong>
+            <RangedWeapon_Cooldown>1.55</RangedWeapon_Cooldown>
+        </statBases>
+
+        <costList>
+            <Steel>45</Steel>
+            <ComponentSpacer>2</ComponentSpacer>
+        </costList>
+
+        <equippedStatOffsets>
+            <MoveSpeed>-0.15</MoveSpeed>
+        </equippedStatOffsets>
+
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>Bullet_Hyponeedle</defaultProjectile>
+                <warmupTime>1.8</warmupTime>
+                <range>25.9</range>
+                <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+                <burstShotCount>3</burstShotCount>
+                <soundCast>Shot_Minigun</soundCast>
+                <soundCastTail>GunTail_Medium</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+            </li>
+        </verbs>
+
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                    </capacities>
+                    <power>9</power>
+                    <cooldownTime>2</cooldownTime>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+        </tools>
+
+    <!-- Add Emplacement compatibility here-->
+
+    </ThingDef>
+
+    <!-- Hyponeedle Clusterlauncher, a shotgun -->
+
+    <ThingDef ParentName="BaseHumanMakeableGun">
+        <defName>Gun_HyponeedleClusterlauncher</defName>
+        <label>hyponeedle clusterlauncher</label>
+        <description>Dubbed the Catfish in black market orbital bazaars, the Clusterlauncher has a reputation of making small rooms a mess. Initially built as a top-break action and short barrel for simplicity, the weapon formerly used by desperate rebels became a favorite among scrappy pirate boarding parties.
+        
+        The Clusterlauncher scatters two shells full of hyponeedles across a short distance. Each needle is small enough to leave a barely noticeable wound, but leaves the target susceptible to environmental threats.</description>
+
+        <techLevel>Industrial</techLevel>
+
+        <graphicData>
+            <texPath>HyponeedleClusterlauncher</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+
+        <!--
+
+        <uiIconScale>1.5</uiIconScale>
+
+        -->
+
+        <soundInteract>Interact_Autopistol</soundInteract>
+
+        <recipeMaker>
+            <researchPrerequisites>
+                <li>BlowbackOperation</li>
+                <li>StandardGravtech</li>
+            </researchPrerequisites>
+            <skillRequirements>
+                <Crafting>10</Crafting>
+            </skillRequirements>
+            <displayPriority>445</displayPriority>
+        </recipeMaker>
+
+        <weaponTags>
+            <li>SimpleGun</li>
+        </weaponTags>
+
+        <weaponClasses>
+            <li>RangedLight</li>
+        </weaponClasses>
+
+        <statBases>
+            <WorkToMake>12000</WorkToMake>
+            <Mass>9</Mass>
+                <AccuracyTouch>0.75</AccuracyTouch>
+                <AccuracyShort>0.85</AccuracyShort>
+                <AccuracyMedium>0.77</AccuracyMedium>
+                <AccuracyLong>0.64</AccuracyLong>
+            <RangedWeapon_Cooldown>1.25</RangedWeapon_Cooldown>
+        </statBases>
+
+        <costList>
+            <Steel>45</Steel>
+            <ComponentSpacer>2</ComponentSpacer>
+        </costList>
+
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>Bullet_Hyponeedle</defaultProjectile>
+                <warmupTime>0.9</warmupTime>
+                <range>16</range>
+                <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+                <burstShotCount>2</burstShotCount>
+                <soundCast>Shot_Shotgun</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+            </li>
+        </verbs>
+
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                    </capacities>
+                    <power>9</power>
+                    <cooldownTime>2</cooldownTime>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+        </tools>
+    </ThingDef>
+
+    <!-- Hyponeedle Grenade -->
+
+    <ThingDef ParentName="BaseMakeableGrenade">
+    <defName>Grenade_HyponeedleBomb</defName>
+    <label>hyponeedle bomb</label>
+    <description>PLACEHOLDER</description>
+
+    <recipeMaker>
+        <researchPrerequisite>StandardGravtech</researchPrerequisite>
+    </recipeMaker>
+
+    <tickerType>Normal</tickerType>
+
+    <graphicData>
+        <texPath>HyponeedleBomb</texPath>
+
+    
+</Defs>
