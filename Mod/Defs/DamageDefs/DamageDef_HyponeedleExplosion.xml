@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <DamageDef ParentName="Bomb">
+        <defName>HyponeedleExplosion</defName>
+        <label>hyponeedle explosion</label>
+        <workerClass>SockosNeedle_Weaponry.DamageWorker_Hyponeedle</workerClass>
+        <defaultDamage>5</defaultDamage>
+        <minDamageToFragment>1</minDamageToFragment>
+        <defaultArmorPenetration>0.10</defaultArmorPenetration>
+        <defaultStoppingPower>0.5</defaultStoppingPower>
+        <hediff>Stab</hediff>
+        <hediffSolid>Crack</hediffSolid>
+    </DamageDef>
+</Defs>

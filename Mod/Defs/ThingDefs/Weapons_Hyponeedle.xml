@@ -285,20 +285,89 @@ The launcher spits out volleys of stiff hyponeedles at a steady pace, overwhelmi
     </ThingDef>
 
     <!-- Hyponeedle Grenade -->
-
     <ThingDef ParentName="BaseMakeableGrenade">
-    <defName>Grenade_HyponeedleBomb</defName>
-    <label>hyponeedle bomb</label>
-    <description>PLACEHOLDER</description>
+        <defName>Grenade_HyponeedleBomb</defName>
+        <label>hyponeedle bomb</label>
+        <description>Commonly known as Hedgehogs, these grenades are little more than a collection of spent hyponeedles stuffed into a tin with an explosive charge and a fuse mounted on a stick. These grenades spread their hyponeedles as shrapnel in targets near to the explosion.</description>
 
-    <recipeMaker>
-        <researchPrerequisite>StandardGravtech</researchPrerequisite>
-    </recipeMaker>
+        <recipeMaker>
+            <researchPrerequisite>StandardGravtech</researchPrerequisite>
+        </recipeMaker>
 
-    <tickerType>Normal</tickerType>
+        <tickerType>Normal</tickerType>
 
-    <graphicData>
-        <texPath>HyponeedleBomb</texPath>
+        <graphicData>
+            <texPath>HyponeedleBomb</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <uiIconScale>1.3</uiIconScale>
+        <soundInteract>Interact_Grenade</soundInteract>
+        <techLevel>Industrial</techLevel>
+        
+        <statBases>
+            <Mass>1</Mass>
+            <RangedWeapon_Cooldown>2.66</RangedWeapon_Cooldown>
+            <WorkToMake>5000</WorkToMake>
+        </statBases>
 
-    
+        <costList>
+            <Steel>30</Steel>
+            <Chemfuel>50</Chemfuel>
+        </costList>
+
+        <weaponTags>
+            <li>GrenadeDestructive</li>
+            <li>EmpireGrenadeDestructive</li>
+        </weaponTags>
+        
+        <thingCategories>
+            <li>Grenades</li>
+        </thingCategories>
+
+        <smeltable>true</smeltable>
+        
+        <verbs>
+            <li>
+                <label>throw hyponeedle bomb</label>
+                <verbClass>Verb_LaunchProjectile</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <range>16</range>
+                <forcedMissRadius>1.9</forcedMissRadius>
+                <warmupTime>1.5</warmupTime>
+                <noiseRadius>4</noiseRadius>
+                <ai_IsBuildingDestroyer>true</ai_IsBuildingDestroyer>
+                <soundCast>ThrowGrenade</soundCast>
+                <targetParams>
+                    <canTargetLocations>true</canTargetLocations>
+                </targetParams>
+                <defaultProjectile>Proj_HyponeedleBomb</defaultProjectile>
+                <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+            </li>
+        </verbs>
+        
+        <comps>
+            <li Class="CompProperties_Explosive">
+                <explosiveRadius>2.66</explosiveRadius>
+                <explosiveDamageType>HyponeedleExplosion</explosiveDamageType>
+                <requiredDamageTypeToExplode>Flame</requiredDamageTypeToExplode>
+            </li>
+        </comps>
+
+    </ThingDef>
+
+    <ThingDef ParentName="BaseGrenadeProjectile">
+        <defName>Proj_HyponeedleBomb</defName>
+        <label>hyponeedle bomb</label>
+        <thingClass>Projectile_Explosive</thingClass>
+        <graphicData>
+            <texPath>HyponeedleBomb_Projectile</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile>
+            <damageAmountBase>5</damageAmountBase>
+            <explosionRadius>1.9</explosionRadius>
+            <damageDef>HyponeedleExplosion</damageDef>
+            <explosionDelay>70</explosionDelay>
+        </projectile>
+    </ThingDef>
 </Defs>

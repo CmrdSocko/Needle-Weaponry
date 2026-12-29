@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <DamageDef ParentName="Bullet">
+        <defName>Hyponeedle</defName>
+        <label>hyponeedle</label>
+        <workerClass>SockosNeedle_Weaponry.DamageWorker_Hyponeedle</workerClass>
+        <hediff>Stab</hediff>
+        <hediffSolid>Crack</hediffSolid>
+    </DamageDef>
+</Defs>
