@@ -5,6 +5,9 @@ obj/
 # Local RimWorld game assemblies
 Assemblies/
 
+# Compiled mod assemblies
+Mod/Assemblies/*.dll
+
 # Visual Studio / VS Code local files
 .vs/
 *.user
